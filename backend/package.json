@@ -1,0 +1,28 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "tsc --p ./tsconfig.prod.json",
+    "preview": "node ./dist/index.js",
+    "dev": "cross-env NODE_ENV=development nodemon index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/INextYP/architecture-sprint-8.git"
+  },
+  "private": true,
+  "dependencies": {
+    "cors": "^2.8.5",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/jsonwebtoken": "^9.0.9",
+    "typescript": "^5.8.2"
+  }
+}
